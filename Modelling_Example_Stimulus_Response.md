@@ -6,7 +6,7 @@
 
 ## System Under Test[¶](#System-Under-Test)
 
-We want to test our [java program](Java_program.md) 'StimulusResponse.java'  
+We want to test our [java program](Java_program) 'StimulusResponse.java'  
 
     /**********************************************************************************************
      Communication via stream-mode socket;
@@ -100,12 +100,12 @@ ENDDEF
 
 ## Model Based Testing[¶](#Model-Based-Testing)
 
-1.  Start the SUT: run the [Java program](Java_program.md) in a command window.  
+1.  Start the SUT: run the [Java program](Java_program) in a command window.  
 
     <pre> java StimulusResponse
     </pre>
 
-2.  Start TorXakis: run the [TorXakis](TorXakis.md) with the StimulusResponse model describe above in another command window.  
+2.  Start TorXakis: run the [TorXakis](TorXakis) with the StimulusResponse model describe above in another command window.  
 
     <pre> torxakis StimulusResponse.txs
     </pre>
@@ -133,12 +133,12 @@ ENDDEF
 
 ### Errorneous SUT[¶](#Errorneous-SUT)
 
-1.  Start the errorneous SUT: run the errorneous [Java program](Java_program.md) 'StimulusNoResponse.java' in a command window.  
+1.  Start the errorneous SUT: run the errorneous [Java program](Java_program) 'StimulusNoResponse.java' in a command window.  
 
     <pre> java StimulusNoResponse
     </pre>
 
-2.  Start TorXakis: run the [TorXakis](TorXakis.md) with the StimulusResponse model describe above in another command window.  
+2.  Start TorXakis: run the [TorXakis](TorXakis) with the StimulusResponse model describe above in another command window.  
 
     <pre> torxakis StimulusResponse.txs
     </pre>

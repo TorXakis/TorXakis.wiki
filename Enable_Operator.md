@@ -6,8 +6,8 @@
 
 ## Syntax[¶](#Syntax)
 
-[processBehaviour](ProcessBehaviour.md) >>> [processBehaviour](ProcessBehaviour.md)  
-[processBehaviour](ProcessBehaviour.md) >>> "ACCEPT" ("?" [varDecl](VarDecl.md) | "!" [valExpr](ValExpr.md) )* IN [processBehaviour](ProcessBehaviour.md) NI
+[processBehaviour](ProcessBehaviour) >>> [processBehaviour](ProcessBehaviour)  
+[processBehaviour](ProcessBehaviour) >>> "ACCEPT" ("?" [varDecl](VarDecl) | "!" [valExpr](ValExpr) )* IN [processBehaviour](ProcessBehaviour) NI
 
 <a name="Semantics"></a>
 

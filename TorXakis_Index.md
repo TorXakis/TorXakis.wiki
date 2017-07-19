@@ -6,141 +6,141 @@
 
 ## A[¶](#A)
 
-[Accessor function](Function.md)
+[Accessor function](Function)
 
 <a name="B"></a>
 
 ## B[¶](#B)
 
-[Bugs](Bugs.md)
+[Bugs](Bugs)
 
 <a name="C"></a>
 
 ## C[¶](#C)
 
-[CapsId](CapsId.md)  
-[Channel Definition CHANDEF](ChanDefs.md)  
-[Choice Operator ##](Choice_Operator.md)  
-[Comment](Comment.md)  
-[Communications](Communications.md)  
-[Condition [[ ]]](Condition.md)  
-[Constant Definition CONSTDEF](ConstDefs.md)  
-[Connection Definition CNECTDEF](CnectDefs.md)
+[CapsId](CapsId)  
+[Channel Definition CHANDEF](ChanDefs)  
+[Choice Operator ##](Choice_Operator)  
+[Comment](Comment)  
+[Communications](Communications)  
+[Condition [[ ]]](Condition)  
+[Constant Definition CONSTDEF](ConstDefs)  
+[Connection Definition CNECTDEF](CnectDefs)
 
 <a name="D"></a>
 
 ## D[¶](#D)
 
-[Data Type](Data_Type.md)  
-[Developers](Developers.md)  
-[Disable Operator [>>](Disable_Operator.md)
+[Data Type](Data_Type)  
+[Developers](Developers)  
+[Disable Operator [>>](Disable_Operator)
 
 <a name="E"></a>
 
 ## E[¶](#E)
 
-[Eclipse](Eclipse.md)  
-[Editors](Editors.md)  
-[Enable Operator >>>](Enable_Operator.md)  
-[EXIT](EXIT.md)
+[Eclipse](Eclipse)  
+[Editors](Editors)  
+[Enable Operator >>>](Enable_Operator)  
+[EXIT](EXIT)
 
 <a name="F"></a>
 
 ## F[¶](#F)
 
-[Function Definition FUNCDEF](FuncDefs.md)  
-[Function](Function.md)
+[Function Definition FUNCDEF](FuncDefs)  
+[Function](Function)
 
 <a name="G"></a>
 
 ## G[¶](#G)
 
-[Guard Operator =>>](Guard_Operator.md)  
-[Global variable](Modelling_Example_Shared_Memory.md)
+[Guard Operator =>>](Guard_Operator)  
+[Global variable](Modelling_Example_Shared_Memory)
 
 <a name="H"></a>
 
 ## H[¶](#H)
 
-[HIDE](HIDE.md)
+[HIDE](HIDE)
 
 <a name="I"></a>
 
 ## I[¶](#I)
 
 [Input Enabled](Input_Enabled.html)  
-[Installation](Installation.md)  
-[Interrupt Operator [><](Interrupt_Operator.md)  
-[is<constructorName>](Function.md)
+[Installation](Installation)  
+[Interrupt Operator [><](Interrupt_Operator)  
+[is<constructorName>](Function)
 
 <a name="J"></a>
 
 ## J[¶](#J)
 
-[Java program](Java_program.md)
+[Java program](Java_program)
 
 <a name="L"></a>
 
 ## L[¶](#L)
 
-[Language Definition](Language_Definition.md)  
-[LET](LET.md)  
-[License](License.md)
+[Language Definition](Language_Definition)  
+[LET](LET)  
+[License](License)
 
 <a name="M"></a>
 
 ## M[¶](#M)
 
-[Model Definition MODELDEF](ModelDefs.md)  
-[Modelling Examples](Modelling_Examples.md)  
-[Modelling Example - Control Loop](Modelling_Example_Control_Loop.md)  
-[Modelling Example - Customers Orders](Modelling_Example_Customers_Orders.md)  
-[Modelling Example - Lucky People](Modelling_Example_Lucky_People.md)  
-[Modelling Example - Shared Memory](Modelling_Example_Shared_Memory.md)  
-[Modelling Example - Stimulus Response](Modelling_Example_Stimulus_Response.md)
+[Model Definition MODELDEF](ModelDefs)  
+[Modelling Examples](Modelling_Examples)  
+[Modelling Example - Control Loop](Modelling_Example_Control_Loop)  
+[Modelling Example - Customers Orders](Modelling_Example_Customers_Orders)  
+[Modelling Example - Lucky People](Modelling_Example_Lucky_People)  
+[Modelling Example - Shared Memory](Modelling_Example_Shared_Memory)  
+[Modelling Example - Stimulus Response](Modelling_Example_Stimulus_Response)
 
 <a name="N"></a>
 
 ## N[¶](#N)
 
-[Notepad++](Notepad++.md)
+[Notepad++](Notepad++)
 
 <a name="P"></a>
 
 ## P[¶](#P)
 
-[Parallel Operator |||](Parallel_Operator.md)  
-[processBehaviour](ProcessBehaviour.md)  
-[Process Definition PROCDEF](ProcDefs.md)
+[Parallel Operator |||](Parallel_Operator)  
+[processBehaviour](ProcessBehaviour)  
+[Process Definition PROCDEF](ProcDefs)
 
 <a name="S"></a>
 
 ## S[¶](#S)
 
-[Sequence Operator >->](Sequence_Operator.md)  
-[SmallId](SmallId.md)  
-[State Automaton Definition STAUTDEF](StautDef.md)  
-[STOP](STOP.md)  
-[Synchronized Operator ||](Synchronized_Operator.md)  
-[Synchronized Channels Operator |[ ]|](Synchronized_Channels_Operator.md)  
-[Synchronous Operator |](Synchronous_Operator.md)
+[Sequence Operator >->](Sequence_Operator)  
+[SmallId](SmallId)  
+[State Automaton Definition STAUTDEF](StautDef)  
+[STOP](STOP)  
+[Synchronized Operator ||](Synchronized_Operator)  
+[Synchronized Channels Operator |[ ]|](Synchronized_Channels_Operator)  
+[Synchronous Operator |](Synchronous_Operator)
 
 <a name="T"></a>
 
 ## T[¶](#T)
 
-[TorXakis](TorXakis.md)  
-[Type Definition TYPEDEF](TypeDefs.md)  
-[type checking functions](Function.md)
+[TorXakis](TorXakis)  
+[Type Definition TYPEDEF](TypeDefs)  
+[type checking functions](Function)
 
 <a name="V"></a>
 
 ## V[¶](#V)
 
-[Version](Version.md)
+[Version](Version)
 
 <a name="W"></a>
 
 ## W[¶](#W)
 
-[Website](Website.md)
+[Website](Website)

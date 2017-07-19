@@ -3,14 +3,14 @@
 # Modelling Example - Shared Memory[¶](#Modelling-Example-Shared-Memory)
 
 How can we model shared memory, i.e., a global variable, in TorXakis?  
-For simplicity, we will assume that the shared memory stores a value of [Data Type](Data_Type.md) Int.
+For simplicity, we will assume that the shared memory stores a value of [Data Type](Data_Type) Int.
 
 <a name="Basic-Solution"></a>
 
 ## Basic Solution[¶](#Basic-Solution)
 
 We define a process _memory_ to manage the shared memory.  
-In the basic solution, this _memory_ process has two communication channels of [Data Type](Data_Type.md) Int: Read and Write.  
+In the basic solution, this _memory_ process has two communication channels of [Data Type](Data_Type) Int: Read and Write.  
 This _memory_ process is a recursive process, with one parameter: the current memory value.  
 The process  
 either provides the current value over the Read channel,  
@@ -145,7 +145,7 @@ See the example ReadWriteConflict for more details.
 ## Advanced Solution[¶](#Advanced-Solution)
 
 In the advanced solution, the _memory_ process has only one communication channel: Memory.  
-This communication channel has as [Data Type](Data_Type.md) MemoryAccess which is defined as follows  
+This communication channel has as [Data Type](Data_Type) MemoryAccess which is defined as follows  
 
 <pre>TYPEDEF MemoryAccess ::= Read  { value :: Int }
                        | Write { newValue :: Int }

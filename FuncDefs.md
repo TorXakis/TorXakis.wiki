@@ -25,7 +25,7 @@
 <td>funcDef  
 </td>
 
-<td>funcName "(" neVarsDeclarationList? ")" "::" typeName "::=" [valExpr](ValExpr.md)  
+<td>funcName "(" neVarsDeclarationList? ")" "::" typeName "::=" [valExpr](ValExpr)  
 </td>
 
 </tr>
@@ -65,7 +65,7 @@
 <td>funcName  
 </td>
 
-<td>[SmallId](SmallId.md)  
+<td>[SmallId](SmallId)  
 </td>
 
 </tr>
@@ -75,7 +75,7 @@
 <td>varName  
 </td>
 
-<td>[SmallId](SmallId.md)  
+<td>[SmallId](SmallId)  
 </td>
 
 </tr>
@@ -85,7 +85,7 @@
 <td>typeName  
 </td>
 
-<td>[CapsId](CapsId.md)  
+<td>[CapsId](CapsId)  
 </td>
 
 </tr>

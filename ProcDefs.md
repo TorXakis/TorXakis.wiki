@@ -25,7 +25,7 @@
 <td>procDef  
 </td>
 
-<td>procName "[" neChannelDeclList? "]" "(" neVarDeclList? ")" exitDecl? "::=" [processBehaviour](ProcessBehaviour.md)  
+<td>procName "[" neChannelDeclList? "]" "(" neVarDeclList? ")" exitDecl? "::=" [processBehaviour](ProcessBehaviour)  
 </td>
 
 </tr>
@@ -115,7 +115,7 @@
 <td>procName  
 </td>
 
-<td>[SmallId](SmallId.md)  
+<td>[SmallId](SmallId)  
 </td>
 
 </tr>
@@ -125,7 +125,7 @@
 <td>channelName  
 </td>
 
-<td>[CapsId](CapsId.md)  
+<td>[CapsId](CapsId)  
 </td>
 
 </tr>
@@ -135,7 +135,7 @@
 <td>typeName  
 </td>
 
-<td>[CapsId](CapsId.md)  
+<td>[CapsId](CapsId)  
 </td>
 
 </tr>
@@ -145,7 +145,7 @@
 <td>varName  
 </td>
 
-<td>[SmallId](SmallId.md)  
+<td>[SmallId](SmallId)  
 </td>
 
 </tr>

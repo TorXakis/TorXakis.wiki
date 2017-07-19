@@ -58,7 +58,7 @@ A correction contains
 
 The correction value has a relation with the two inputs: the intended and measured values as reported in the production and measurement reports, respectively. This relation is expressed as a constraint between the correction, intended, and measured values.
 
-The behaviour of the correct process is captured in the following recursive TorXakis [Process Definition](ProcDefs.md):  
+The behaviour of the correct process is captured in the following recursive TorXakis [Process Definition](ProcDefs):  
 
 <pre>PROCDEF correct [ In_ProduceReport      :: ProduceReport
                 ; In_MeasureReport      :: MeasureReport
@@ -91,7 +91,7 @@ Measure is modelled without buffers for material. So the behaviour of measure wi
 
 Incoming material is associated with an identifier. This indentifier not only must be associated with the outgoing material but also be present in the generated report.
 
-The behaviour of the measure process is captured in the following recursive TorXakis [Process Definition](ProcDefs.md):  
+The behaviour of the measure process is captured in the following recursive TorXakis [Process Definition](ProcDefs):  
 
 <pre>PROCDEF measure [ In_Material   :: Int
                 ; Out_Report    :: MeasureReport
@@ -146,7 +146,7 @@ A correction is only obtained after both the production report and the outgoing 
 
 Incoming material is associated with an identifier. This indentifier not only must be associated with the outgoing material but also be present in the generated report and in the resulting correction.
 
-The behaviour of the produce process is captured in the following TorXakis [Process Definitions](ProcDefs.md).  
+The behaviour of the produce process is captured in the following TorXakis [Process Definitions](ProcDefs).  
 These two processes were needed to capture the difference between the first and all other production steps.  
 
 <pre>PROCDEF produce [ In_Material           :: Int
@@ -189,7 +189,7 @@ ENDDEF
 
 ![](/attachments/download/1613/controlloop.jpg)
 
-The behaviour of the control loop process is captured in the following TorXakis [Process Definitions](ProcDefs.md).  
+The behaviour of the control loop process is captured in the following TorXakis [Process Definitions](ProcDefs).  
 The three earlier described processes are linked together using their communication channels.  
 
 <pre>PROCDEF model [ In_Material                 :: Int

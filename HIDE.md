@@ -15,7 +15,7 @@
 <td>hideProcessBehaviour  
 </td>
 
-<td>"HIDE" "[" neChannelsDeclList? "]" "IN" [processBehaviour](ProcessBehaviour.md) "NI"  
+<td>"HIDE" "[" neChannelsDeclList? "]" "IN" [processBehaviour](ProcessBehaviour) "NI"  
 </td>
 
 </tr>
@@ -65,7 +65,7 @@
 <td>channelName  
 </td>
 
-<td>[CapsId](CapsId.md)  
+<td>[CapsId](CapsId)  
 </td>
 
 </tr>
@@ -75,7 +75,7 @@
 <td>typeName  
 </td>
 
-<td>[CapsId](CapsId.md)  
+<td>[CapsId](CapsId)  
 </td>
 
 </tr>

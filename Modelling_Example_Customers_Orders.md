@@ -31,7 +31,7 @@ A new report can incorporate multiple inputs, i.e., not every input necessarily 
 
 ## TorXakis specification[¶](#TorXakis-specification)
 
-Using the [sample XSD File: Customers and Orders](https://msdn.microsoft.com/en-us/library/bb675181.aspx), it is straightforward to define not only the following [Type Definitions](TypeDefs.md)  
+Using the [sample XSD File: Customers and Orders](https://msdn.microsoft.com/en-us/library/bb675181.aspx), it is straightforward to define not only the following [Type Definitions](TypeDefs)  
 
 <pre>TYPEDEF RootType ::= 
     C_RootType { customers :: List_CustomerType ; orders :: List_OrderType }
@@ -86,7 +86,7 @@ TYPEDEF ShipInfoType ::=
 ENDDEF
 </pre>
 
-but also the following [Function Definitions](FuncDefs.md) to capture the constraints on these types  
+but also the following [Function Definitions](FuncDefs) to capture the constraints on these types  
 
 <pre>FUNCDEF isValid_RootType ( t :: RootType ) :: Bool ::= 
        isValid_List_CustomerType(customers(t), 0, CAbsent_Int) 
@@ -214,9 +214,9 @@ PROCDEF bufferedOutput [ IReport, OReport :: String ] (queue :: StringList) ::=
 ENDDEF
 </pre>
 
-Using these [Type Definitions](TypeDefs.md) and [Function Definitions](FuncDefs.md),  
-we define the following [Process Definition](ProcDefs.md),  
-[Channel Definition](ChanDefs.md), [Model Definition](ModelDefs.md), and [Connection Definition](CnectDefs.md)  
+Using these [Type Definitions](TypeDefs) and [Function Definitions](FuncDefs),  
+we define the following [Process Definition](ProcDefs),  
+[Channel Definition](ChanDefs), [Model Definition](ModelDefs), and [Connection Definition](CnectDefs)  
 
 <pre>PROCDEF handle [ Customer :: CustomerType; Order :: OrderType; Report :: String ] (cs :: List_CustomerType; os :: List_OrderType; changed :: Bool) EXIT ::= 
         [[ changed ]] =>>   (   Report ! toXml ( C_RootType ( cs, os ) ) 

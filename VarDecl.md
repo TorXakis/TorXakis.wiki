@@ -25,7 +25,7 @@
 <td>varName  
 </td>
 
-<td>[SmallId](SmallId.md)  
+<td>[SmallId](SmallId)  
 </td>
 
 </tr>
@@ -35,7 +35,7 @@
 <td>typeName  
 </td>
 
-<td>[CapsId](CapsId.md)  
+<td>[CapsId](CapsId)  
 </td>
 
 </tr>

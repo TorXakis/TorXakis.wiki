@@ -15,7 +15,7 @@
 <td>communications  
 </td>
 
-<td>communication ("[|](Synchronous_Operator.md)" communication)* ([condition](Condition.md))?  
+<td>communication ("[|](Synchronous_Operator)" communication)* ([condition](Condition))?  
 </td>
 
 </tr>
@@ -25,7 +25,7 @@
 <td>communication  
 </td>
 
-<td>channelName ("!" [valExpr](ValExpr.md) | "?" [varDecl](VarDecl.md) )*  
+<td>channelName ("!" [valExpr](ValExpr) | "?" [varDecl](VarDecl) )*  
 </td>
 
 </tr>
@@ -35,7 +35,7 @@
 <td>channelName  
 </td>
 
-<td>[CapsId](CapsId.md)  
+<td>[CapsId](CapsId)  
 </td>
 
 </tr>
@@ -58,8 +58,8 @@ the list of data types as specified in the channel definition.
 The operator ! denotes that the data item is fully specified: a known value is communicated.  
 The operator ? denotes that the data item is underspecified: (part of) the value that is communicated is unknown.
 
-The predefined channel [EXIT](EXIT.md) must be used to communicate process termination.  
-Communication over the predefined channel [EXIT](EXIT.md) might include exit values.
+The predefined channel [EXIT](EXIT) must be used to communicate process termination.  
+Communication over the predefined channel [EXIT](EXIT) might include exit values.
 
 <a name="Examples"></a>
 

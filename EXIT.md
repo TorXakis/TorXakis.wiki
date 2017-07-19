@@ -6,7 +6,7 @@
 
 ## Syntax[¶](#Syntax)
 
-"EXIT" ("?" [varDecl](VarDecl.md) | "!" [valExpr](ValExpr.md))*
+"EXIT" ("?" [varDecl](VarDecl) | "!" [valExpr](ValExpr))*
 
 <a name="Semantics"></a>
 

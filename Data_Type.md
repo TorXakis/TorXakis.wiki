@@ -76,4 +76,4 @@ Consequence: regular expression like (a{0}) and [a-\]] will fail. Of course, the
 ## User Defined Data Types[¶](#User-Defined-Data-Types)
 
 In TorXakis, one can defined datatypes, including unions, Cartesian Products, and recursive types, using  
-[TYPEDEF](TypeDefs.md).
+[TYPEDEF](TypeDefs).

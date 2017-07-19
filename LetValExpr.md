@@ -15,7 +15,7 @@
 <td>letValExpr  
 </td>
 
-<td>"LET" assignment (";" assignment)* "IN" [valExpr](ValExpr.md) "NI"  
+<td>"LET" assignment (";" assignment)* "IN" [valExpr](ValExpr) "NI"  
 </td>
 
 </tr>
@@ -25,7 +25,7 @@
 <td>assignment  
 </td>
 
-<td>[varDecl](VarDecl.md) "=" [valExpr](ValExpr.md)  
+<td>[varDecl](VarDecl) "=" [valExpr](ValExpr)  
 </td>
 
 </tr>

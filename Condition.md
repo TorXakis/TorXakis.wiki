@@ -15,7 +15,7 @@
 <td>condition  
 </td>
 
-<td>[[ [valExpr](ValExpr.md) ]]  
+<td>[[ [valExpr](ValExpr) ]]  
 </td>
 
 </tr>
@@ -28,7 +28,7 @@
 
 ## Semantics[¶](#Semantics)
 
-The type of the [valExpr](ValExpr.md) is [Bool](Data_Type.md).
+The type of the [valExpr](ValExpr) is [Bool](Data_Type).
 
 <a name="Examples"></a>
 

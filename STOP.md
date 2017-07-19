@@ -13,5 +13,5 @@ STOP
 ## Semantics[¶](#Semantics)
 
 STOP is the inactive process.  
-STOP never communicates with other processes, including termination over [EXIT](EXIT.md).  
+STOP never communicates with other processes, including termination over [EXIT](EXIT).  
 STOP is comparable to deadlock.

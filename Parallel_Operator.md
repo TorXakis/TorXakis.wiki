@@ -6,7 +6,7 @@
 
 ## Syntax[¶](#Syntax)
 
-[processBehaviour](ProcessBehaviour.md) "|||" [processBehaviour](ProcessBehaviour.md)
+[processBehaviour](ProcessBehaviour) "|||" [processBehaviour](ProcessBehaviour)
 
 <a name="Semantics"></a>
 
@@ -47,7 +47,7 @@ In other words, the following three behaviours can be observed:
 <td>First 1 then 2  
 </td>
 
-<td>ChannelId1 ? x [>->](Sequence_Operator.md) ChannelId2 ? y  
+<td>ChannelId1 ? x [>->](Sequence_Operator) ChannelId2 ? y  
 </td>
 
 </tr>
@@ -57,7 +57,7 @@ In other words, the following three behaviours can be observed:
 <td>First 2 then 1  
 </td>
 
-<td>ChannelId2 ? y [>->](Sequence_Operator.md) ChannelId1 ? x  
+<td>ChannelId2 ? y [>->](Sequence_Operator) ChannelId1 ? x  
 </td>
 
 </tr>
@@ -67,7 +67,7 @@ In other words, the following three behaviours can be observed:
 <td>Synchronously  
 </td>
 
-<td>ChannelId1 ? x [|](Synchronous_Operator.md) ChannelId2 ? y  
+<td>ChannelId1 ? x [|](Synchronous_Operator) ChannelId2 ? y  
 </td>
 
 </tr>

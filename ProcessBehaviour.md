@@ -15,20 +15,20 @@
 <td>processBehaviour  
 </td>
 
-<td>  processBehaviour "[>>>](Enable_Operator.md)" processBehaviour  
-| processBehaviour "[>>>](Enable_Operator.md)" "ACCEPT" ("?" [varDecl](VarDecl.md) | "!" [valExpr](ValExpr.md) )* IN processBehaviour NI  
-| processBehaviour "[[>>](Disable_Operator.md)" processBehaviour  
-| processBehaviour "[[><](Interrupt_Operator.md)" processBehaviour  
-| processBehaviour "[||](Synchronized_Operator.md)" processBehaviour  
-| processBehaviour "[|||](Parallel_Operator.md)" processBehaviour  
-| [processBehavioursSynchronizedOnChannels](Synchronized_Channels_Operator.md)  
-| processBehaviour "[##](Choice_Operator.md)" processBehaviour  
-| [condition](Condition.md) "[=>>](Guard_Operator.md)" processBehaviour  
-| [communications](Communications.md) ("[>->](Sequence_Operator.md)" processBehaviour)?  
-| [STOP](STOP.md)  
-| [procCall](ProcCall.md)  
-| [letProcessBehaviour](LET.md)  
-| [hideChannelsInProcessBehaviour](HIDE.md)  
+<td>  processBehaviour "[>>>](Enable_Operator)" processBehaviour  
+| processBehaviour "[>>>](Enable_Operator)" "ACCEPT" ("?" [varDecl](VarDecl) | "!" [valExpr](ValExpr) )* IN processBehaviour NI  
+| processBehaviour "[[>>](Disable_Operator)" processBehaviour  
+| processBehaviour "[[><](Interrupt_Operator)" processBehaviour  
+| processBehaviour "[||](Synchronized_Operator)" processBehaviour  
+| processBehaviour "[|||](Parallel_Operator)" processBehaviour  
+| [processBehavioursSynchronizedOnChannels](Synchronized_Channels_Operator)  
+| processBehaviour "[##](Choice_Operator)" processBehaviour  
+| [condition](Condition) "[=>>](Guard_Operator)" processBehaviour  
+| [communications](Communications) ("[>->](Sequence_Operator)" processBehaviour)?  
+| [STOP](STOP)  
+| [procCall](ProcCall)  
+| [letProcessBehaviour](LET)  
+| [hideChannelsInProcessBehaviour](HIDE)  
 | "(" processBehaviour ")"  
 </td>
 

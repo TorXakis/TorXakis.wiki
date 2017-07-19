@@ -39,7 +39,7 @@
 <td>transition  
 </td>
 
-<td>statename "->" [Communications](Communications.md) "{" update* "}" "->" stateName  
+<td>statename "->" [Communications](Communications) "{" update* "}" "->" stateName  
 </td>
 
 </tr>
@@ -49,7 +49,7 @@
 <td>update  
 </td>
 
-<td>varName+ ":=" [valExpr](ValExpr.md)  
+<td>varName+ ":=" [valExpr](ValExpr)  
 </td>
 
 </tr>
@@ -139,7 +139,7 @@
 <td>procName  
 </td>
 
-<td>[SmallId](SmallId.md)  
+<td>[SmallId](SmallId)  
 </td>
 
 </tr>
@@ -149,7 +149,7 @@
 <td>channelName  
 </td>
 
-<td>[CapsId](CapsId.md)  
+<td>[CapsId](CapsId)  
 </td>
 
 </tr>
@@ -159,7 +159,7 @@
 <td>typeName  
 </td>
 
-<td>[CapsId](CapsId.md)  
+<td>[CapsId](CapsId)  
 </td>
 
 </tr>
@@ -169,7 +169,7 @@
 <td>varName  
 </td>
 
-<td>[SmallId](SmallId.md)  
+<td>[SmallId](SmallId)  
 </td>
 
 </tr>
@@ -179,7 +179,7 @@
 <td>stateName  
 </td>
 
-<td>[SmallId](SmallId.md)  
+<td>[SmallId](SmallId)  
 </td>
 
 </tr>
@@ -194,7 +194,7 @@
 
 Define a state automaton.
 
-A state automaton is a structure consisting of states, state variables, and transitions. A transition specifies how to go from one state to another state, while performing communications and updating the state variables. INIT specifies the initial state and the initial values of the state variables. The header of a state automaton definition is analogous to the header of [Process Definition PROCDEF](ProcDefs.md).
+A state automaton is a structure consisting of states, state variables, and transitions. A transition specifies how to go from one state to another state, while performing communications and updating the state variables. INIT specifies the initial state and the initial values of the state variables. The header of a state automaton definition is analogous to the header of [Process Definition PROCDEF](ProcDefs).
 
 <a name="Examples"></a>
 

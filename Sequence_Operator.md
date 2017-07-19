@@ -6,7 +6,7 @@
 
 ## Syntax[¶](#Syntax)
 
-[communications](Communications.md) ">->" [processBehaviour](ProcessBehaviour.md)
+[communications](Communications) ">->" [processBehaviour](ProcessBehaviour)
 
 <a name="Semantics"></a>
 
