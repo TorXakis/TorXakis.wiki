@@ -47,8 +47,8 @@
 
 <td>  "CHAN" "OUT" channelName "HOST" hostName "PORT" portNumber  
 | "CHAN" "IN" channelName "HOST" hostName "PORT" portNumber  
-| "ENCODE" channelName "?" [varDecl](VarDecl.html) "->" "!" [valExpr](ValExpr.html)  
-| "DECODE" channelName "!" [valExpr](ValExpr.html) "<-" "?" [varDecl](VarDecl.html)  
+| "ENCODE" channelName "?" [varDecl](VarDecl.md) "->" "!" [valExpr](ValExpr.md)  
+| "DECODE" channelName "!" [valExpr](ValExpr.md) "<-" "?" [varDecl](VarDecl.md)  
 </td>
 
 </tr>
@@ -58,7 +58,7 @@
 <td>cnectName  
 </td>
 
-<td>[CapsId](CapsId.html)  
+<td>[CapsId](CapsId.md)  
 </td>
 
 </tr>
@@ -68,7 +68,7 @@
 <td>channelName  
 </td>
 
-<td>[CapsId](CapsId.html)  
+<td>[CapsId](CapsId.md)  
 </td>
 
 </tr>
@@ -78,7 +78,7 @@
 <td>hostName  
 </td>
 
-<td>[String](Data_Type.html)  
+<td>[String](Data_Type.md)  
 </td>
 
 </tr>
@@ -88,7 +88,7 @@
 <td>portNumber  
 </td>
 
-<td>[Int](Data_Type.html)  
+<td>[Int](Data_Type.md)  
 </td>
 
 </tr>

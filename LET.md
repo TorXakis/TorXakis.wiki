@@ -15,7 +15,7 @@
 <td>letProcessBehaviour  
 </td>
 
-<td>"LET" assignment (";" assignment)* "IN" [processBehaviour](ProcessBehaviour.html) "NI"  
+<td>"LET" assignment (";" assignment)* "IN" [processBehaviour](ProcessBehaviour.md) "NI"  
 </td>
 
 </tr>
@@ -25,7 +25,7 @@
 <td>assignment  
 </td>
 
-<td>[varDecl](VarDecl.html) "=" [valExpr](ValExpr.html)  
+<td>[varDecl](VarDecl.md) "=" [valExpr](ValExpr.md)  
 </td>
 
 </tr>

@@ -15,7 +15,7 @@
 <td>modelDef  
 </td>
 
-<td>"MODELDEF" modelName "::=" "CHAN" "IN" neChannelNameList? "CHAN" "OUT" neChannelNameList? "BEHAVIOUR" [processBehaviour](ProcessBehaviour.html) "ENDDEF"  
+<td>"MODELDEF" modelName "::=" "CHAN" "IN" neChannelNameList? "CHAN" "OUT" neChannelNameList? "BEHAVIOUR" [processBehaviour](ProcessBehaviour.md) "ENDDEF"  
 </td>
 
 </tr>
@@ -35,7 +35,7 @@
 <td>modelName  
 </td>
 
-<td>[CapsId](CapsId.html)  
+<td>[CapsId](CapsId.md)  
 </td>
 
 </tr>
@@ -45,7 +45,7 @@
 <td>channelName  
 </td>
 
-<td>[CapsId](CapsId.html)  
+<td>[CapsId](CapsId.md)  
 </td>
 
 </tr>
@@ -58,13 +58,13 @@
 
 ## Semantics[¶](#Semantics)
 
-Define a model, with its input and output channels for external communication, and the definition of its behaviour. Input and output channels shall be defined in a channel definition [CHANDEF](ChanDefs.html).
+Define a model, with its input and output channels for external communication, and the definition of its behaviour. Input and output channels shall be defined in a channel definition [CHANDEF](ChanDefs.md).
 
 <a name="Examples"></a>
 
 ## Examples[¶](#Examples)
 
-The following model synchronizes using the [Synchronized Operator ||](Synchronized_Operator.html) a specification with a sequence.  
+The following model synchronizes using the [Synchronized Operator ||](Synchronized_Operator.md) a specification with a sequence.  
 
 <pre>MODELDEF  Model ::=
       CHAN IN    A, B

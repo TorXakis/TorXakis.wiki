@@ -15,7 +15,7 @@
 <td>iteValExpr  
 </td>
 
-<td>"IF" [valExpr](ValExpr.html) "THEN" [valExpr](ValExpr.html) "ELSE" [valExpr](ValExpr.html) "FI"  
+<td>"IF" [valExpr](ValExpr.md) "THEN" [valExpr](ValExpr.md) "ELSE" [valExpr](ValExpr.md) "FI"  
 </td>
 
 </tr>

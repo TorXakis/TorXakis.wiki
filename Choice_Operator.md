@@ -6,7 +6,7 @@
 
 ## Syntax[¶](#Syntax)
 
-[processBehaviour](ProcessBehaviour.html) "##" [processBehaviour](ProcessBehaviour.html)
+[processBehaviour](ProcessBehaviour.md) "##" [processBehaviour](ProcessBehaviour.md)
 
 <a name="Semantics"></a>
 

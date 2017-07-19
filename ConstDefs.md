@@ -27,7 +27,7 @@ In TorXakis, the user can define constants using the CONSTDEF keyword.
 <td>constDef  
 </td>
 
-<td>constName "::" typeName "::=" [valExpr](ValExpr.html)  
+<td>constName "::" typeName "::=" [valExpr](ValExpr.md)  
 </td>
 
 </tr>
@@ -37,7 +37,7 @@ In TorXakis, the user can define constants using the CONSTDEF keyword.
 <td>constName  
 </td>
 
-<td>[SmallId](SmallId.html)  
+<td>[SmallId](SmallId.md)  
 </td>
 
 </tr>
@@ -47,7 +47,7 @@ In TorXakis, the user can define constants using the CONSTDEF keyword.
 <td>typeName  
 </td>
 
-<td>[CapsId](CapsId.html)  
+<td>[CapsId](CapsId.md)  
 </td>
 
 </tr>
@@ -61,7 +61,7 @@ In TorXakis, the user can define constants using the CONSTDEF keyword.
 ## Semantics[¶](#Semantics)
 
 Define constants.  
-The ValExpr must yield a constant value of the same [data type](Data_Type.html) as referenced to by the typeName.
+The ValExpr must yield a constant value of the same [data type](Data_Type.md) as referenced to by the typeName.
 
 <a name="Examples"></a>
 

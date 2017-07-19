@@ -189,5 +189,5 @@ In the following sequences of persons, the persons in italics are considered luc
 
 ## Deliverables[¶](#Deliverables)
 
-Provide a TorXakis model: a file named 'LuckyPeople.txs' containing a [model definition](ModelDefs.html) and [connection definition](CnectDefs.html).  
+Provide a TorXakis model: a file named 'LuckyPeople.txs' containing a [model definition](ModelDefs.md) and [connection definition](CnectDefs.md).  
 Provide a test report: a file containing the verdict whether 'LuckyPeople.java' satisfy the requirements and the actual trace(s) used to test the program.

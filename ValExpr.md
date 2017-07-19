@@ -15,10 +15,10 @@
 <td>valExpr  
 </td>
 
-<td>  [letValExpr](LetValExpr.html)  
-| [iteValExpr](IteValExpr.html)  
-| [valExpr](ValExpr.html)? operator [valExpr](ValExpr.html)  
-| [valExpr](ValExpr.html) "::" typeName  
+<td>  [letValExpr](LetValExpr.md)  
+| [iteValExpr](IteValExpr.md)  
+| [valExpr](ValExpr.md)? operator [valExpr](ValExpr.md)  
+| [valExpr](ValExpr.md) "::" typeName  
 | constName  
 | varName  
 | funcName "(" neValExprList? ")"  
@@ -26,7 +26,7 @@
 | Integer  
 | String  
 | "REGEX" "(" RegexVal ")"  
-| "(" [valExpr](ValExpr.html) ")"  
+| "(" [valExpr](ValExpr.md) ")"  
 | "ERROR" String  
 </td>
 
@@ -47,7 +47,7 @@
 <td>neValExprList  
 </td>
 
-<td>[valExpr](ValExpr.html) ("," [valExpr](ValExpr.html))*  
+<td>[valExpr](ValExpr.md) ("," [valExpr](ValExpr.md))*  
 </td>
 
 </tr>
@@ -57,7 +57,7 @@
 <td>typeName  
 </td>
 
-<td>[CapsId](CapsId.html)  
+<td>[CapsId](CapsId.md)  
 </td>
 
 </tr>
@@ -67,7 +67,7 @@
 <td>constName  
 </td>
 
-<td>[SmallId](SmallId.html)  
+<td>[SmallId](SmallId.md)  
 </td>
 
 </tr>
@@ -77,7 +77,7 @@
 <td>varName  
 </td>
 
-<td>[SmallId](SmallId.html)  
+<td>[SmallId](SmallId.md)  
 </td>
 
 </tr>
@@ -87,7 +87,7 @@
 <td>funcName  
 </td>
 
-<td>[SmallId](SmallId.html)  
+<td>[SmallId](SmallId.md)  
 </td>
 
 </tr>

@@ -4,7 +4,7 @@
 
 In TorXakis, the user can define data types using the TYPEDEF keyword.
 
-TorXakis will generate equality, type checking, and accessors [functions](Function.html) for the user defined data types.
+TorXakis will generate equality, type checking, and accessors [functions](Function.md) for the user defined data types.
 
 <a name="Syntax"></a>
 
@@ -89,7 +89,7 @@ TorXakis will generate equality, type checking, and accessors [functions](Functi
 <td>typeName  
 </td>
 
-<td>[CapsId](CapsId.html)  
+<td>[CapsId](CapsId.md)  
 </td>
 
 </tr>
@@ -99,7 +99,7 @@ TorXakis will generate equality, type checking, and accessors [functions](Functi
 <td>constructorName  
 </td>
 
-<td>[CapsId](CapsId.html)  
+<td>[CapsId](CapsId.md)  
 </td>
 
 </tr>
@@ -109,7 +109,7 @@ TorXakis will generate equality, type checking, and accessors [functions](Functi
 <td>fieldname  
 </td>
 
-<td>[SmallId](SmallId.html)  
+<td>[SmallId](SmallId.md)  
 </td>
 
 </tr>
@@ -133,7 +133,7 @@ A data type cannot contain fields with the same fieldname.
 Hence, a constructor cannot contain fields with the same fieldname,  
 and multiple constructors cannot contain a field with the same fieldname.
 
-The typeName associated with fields refers to a [data type](Data_Type.html): either a [predefined data type](Data_Type.html) or a [user defined data type](TypeDefs.html).  
+The typeName associated with fields refers to a [data type](Data_Type.md): either a [predefined data type](Data_Type.md) or a [user defined data type](TypeDefs.md).  
 A data type is called recursive when one or more fields refer to itself.
 
 <a name="Examples"></a>

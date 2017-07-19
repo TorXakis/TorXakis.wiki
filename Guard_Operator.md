@@ -15,17 +15,17 @@
 <td>guardedProcessBehaviour  
 </td>
 
-<td>[condition](Condition.html) =>> [processBehaviour](ProcessBehaviour.html)  
+<td>[condition](Condition.md) =>> [processBehaviour](ProcessBehaviour.md)  
 </td>
 
 </tr>
 
 <tr>
 
-<td>[condition](Condition.html)  
+<td>[condition](Condition.md)  
 </td>
 
-<td>[[ [valExpr](ValExpr.html) ]]  
+<td>[[ [valExpr](ValExpr.md) ]]  
 </td>
 
 </tr>

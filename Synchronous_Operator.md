@@ -6,7 +6,7 @@
 
 ## Syntax[¶](#Syntax)
 
-[communications](Communications.html) "|" [communications](Communications.html)
+[communications](Communications.md) "|" [communications](Communications.md)
 
 <a name="Semantics"></a>
 

@@ -15,7 +15,7 @@
 <td>processesSynchronizedChannels  
 </td>
 
-<td>[processBehaviour](ProcessBehaviour.html) "|[" channelName ("," channelName)* "]|" [processBehaviour](ProcessBehaviour.html)  
+<td>[processBehaviour](ProcessBehaviour.md) "|[" channelName ("," channelName)* "]|" [processBehaviour](ProcessBehaviour.md)  
 </td>
 
 </tr>
@@ -25,7 +25,7 @@
 <td>channelName  
 </td>
 
-<td>[CapsId](CapsId.html)  
+<td>[CapsId](CapsId.md)  
 </td>
 
 </tr>
@@ -40,7 +40,7 @@
 
 process1 |[ ChanA, ChanB ]| process2
 
-process1 and process2 are executed while synchronized over the channels A and B, and [EXIT](EXIT.html).  
+process1 and process2 are executed while synchronized over the channels A and B, and [EXIT](EXIT.md).  
 When both processes have exited then the synchronized channels operator exits.
 
 Each channel name must refer to a channel defined in the scope of this operator.

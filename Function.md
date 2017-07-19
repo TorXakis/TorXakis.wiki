@@ -2,7 +2,7 @@
 
 # Function[¶](#Function)
 
-TorXakis has predefined, implicitly defined [TYPEDEF](TypeDefs.html), and user defined functions.
+TorXakis has predefined, implicitly defined [TYPEDEF](TypeDefs.md), and user defined functions.
 
 <a name="Predefined-Functions"></a>
 
@@ -434,7 +434,7 @@ i.e., add assertions to enforce: (i >= 0) /\ (i < len(s))
 
 <a name="Implicitly-Defined-TYPEDEF-Functions"></a>
 
-## Implicitly Defined [TYPEDEF](TypeDefs.html) Functions[¶](#Implicitly-Defined-TYPEDEF-Functions)
+## Implicitly Defined [TYPEDEF](TypeDefs.md) Functions[¶](#Implicitly-Defined-TYPEDEF-Functions)
 
 TorXakis will automatically generate equality, type checking, and accessors functions for the user defined data types.  
 **Note** accessor functions associated with a particular constructor are only defined for instances of that constructor.
@@ -477,7 +477,7 @@ tail(Cstr_Int(h,t)) == t
 Note that these accessor functions are only defined for instances of the Cstr_Int constructor, i.e.,  
 instances of List_Int for which isCstr_Int(x) returns True. head(CNil_Int) and tail(CNil_Int) are thus not defined.
 
-One should guard the usage of accessor functions with the constructor check, using [IF THEN ELSE FI](IteValExpr.html) .  
+One should guard the usage of accessor functions with the constructor check, using [IF THEN ELSE FI](IteValExpr.md) .  
 
 <pre>IF isCstr_Int(x) THEN head(x) == 5 ELSE False FI
 </pre>
@@ -487,4 +487,4 @@ One should guard the usage of accessor functions with the constructor check, usi
 ## User Defined Functions[¶](#User-Defined-Functions)
 
 In TorXakis, the user can define functions, including recursive functions, using  
-[FUNCDEF](FuncDefs.html).
+[FUNCDEF](FuncDefs.md).

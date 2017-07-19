@@ -65,7 +65,7 @@
 <td>chanDefName  
 </td>
 
-<td>[CapsId](CapsId.html)  
+<td>[CapsId](CapsId.md)  
 </td>
 
 </tr>
@@ -75,7 +75,7 @@
 <td>channelName  
 </td>
 
-<td>[CapsId](CapsId.html)  
+<td>[CapsId](CapsId.md)  
 </td>
 
 </tr>
@@ -85,7 +85,7 @@
 <td>typeName  
 </td>
 
-<td>[CapsId](CapsId.html)  
+<td>[CapsId](CapsId.md)  
 </td>
 
 </tr>
@@ -98,7 +98,7 @@
 
 ## Semantics[¶](#Semantics)
 
-Define all channels that are used on the highest level in the TorXakis-file, i.e., in model definitions ([MODELDEF](ModelDefs.html)) and in connection definitions ([CNECTDEF](CnectDefs.html)). For each channel the types of messages communicated via that channel are defined. At the CHANDEF level, channels do not have an I/O-direction yet; I/O is added on the level of [MODELDEF](ModelDefs.html) and [CNECTDEF](CnectDefs.html).
+Define all channels that are used on the highest level in the TorXakis-file, i.e., in model definitions ([MODELDEF](ModelDefs.md)) and in connection definitions ([CNECTDEF](CnectDefs.md)). For each channel the types of messages communicated via that channel are defined. At the CHANDEF level, channels do not have an I/O-direction yet; I/O is added on the level of [MODELDEF](ModelDefs.md) and [CNECTDEF](CnectDefs.md).
 
 <a name="Examples"></a>
 

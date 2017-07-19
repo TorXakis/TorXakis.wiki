@@ -15,14 +15,14 @@
 <td>specification  
 </td>
 
-<td>( [modelDefs](ModelDefs.html)  
-| [cnectDefs](CnectDefs.html)  
-| [chanDefs](ChanDefs.html)  
-| [typeDefs](TypeDefs.html)  
-| [constDefs](ConstDefs.html)  
-| [funcDefs](FuncDefs.html)  
-| [procDefs](ProcDefs.html)  
-| [stautDef](StautDef.html)  
+<td>( [modelDefs](ModelDefs.md)  
+| [cnectDefs](CnectDefs.md)  
+| [chanDefs](ChanDefs.md)  
+| [typeDefs](TypeDefs.md)  
+| [constDefs](ConstDefs.md)  
+| [funcDefs](FuncDefs.md)  
+| [procDefs](ProcDefs.md)  
+| [stautDef](StautDef.md)  
 ) *  
 </td>
 
@@ -37,5 +37,5 @@
 ## Semantics[¶](#Semantics)
 
 A specification contains zero or more definitions.  
-A [Model Definition](ModelDefs.html) is needed to step a TorXakis model.  
-A [Model Definition](ModelDefs.html) and [Connection Definition](CnectDefs.html) are minimally needed to test a SUT or simulate a system using a TorXakis model.
+A [Model Definition](ModelDefs.md) is needed to step a TorXakis model.  
+A [Model Definition](ModelDefs.md) and [Connection Definition](CnectDefs.md) are minimally needed to test a SUT or simulate a system using a TorXakis model.

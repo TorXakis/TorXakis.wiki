@@ -6,7 +6,7 @@
 
 ## Syntax[¶](#Syntax)
 
-[processBehaviour](ProcessBehaviour.html) "||" [processBehaviour](ProcessBehaviour.html)
+[processBehaviour](ProcessBehaviour.md) "||" [processBehaviour](ProcessBehaviour.md)
 
 <a name="Semantics"></a>
 
@@ -14,7 +14,7 @@
 
 process1 || process2
 
-process1 and process2 are executed while synchronized over all channels, including [EXIT](EXIT.html).
+process1 and process2 are executed while synchronized over all channels, including [EXIT](EXIT.md).
 
 When both processes have exited then the synchronized composition exits.
 

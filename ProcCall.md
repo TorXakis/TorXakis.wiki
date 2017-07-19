@@ -35,7 +35,7 @@
 <td>neValExprList  
 </td>
 
-<td>[valExpr](ValExpr.html) ("," [valExpr](ValExpr.html))*  
+<td>[valExpr](ValExpr.md) ("," [valExpr](ValExpr.md))*  
 </td>
 
 </tr>
@@ -45,7 +45,7 @@
 <td>procName  
 </td>
 
-<td>[SmallId](SmallId.html)  
+<td>[SmallId](SmallId.md)  
 </td>
 
 </tr>
@@ -55,7 +55,7 @@
 <td>channelName  
 </td>
 
-<td>[CapsId](CapsId.html)  
+<td>[CapsId](CapsId.md)  
 </td>
 
 </tr>
@@ -68,5 +68,5 @@
 
 ## Semantics[¶](#Semantics)
 
-Call a user defined process, defined with [PROCDEF](ProcDefs.html).  
+Call a user defined process, defined with [PROCDEF](ProcDefs.md).  
 Channel name must refer to a predefined channel name.
