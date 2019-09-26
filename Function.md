@@ -245,7 +245,7 @@ TorXakis has the following predefined functions; grouped by predefined data type
 <td>/(a,b :: Int) ::= Int  
 </td>
 
-<td>Division Infix operator  
+<td>Division Infix operator according to [Boute's Euclidean definition](#Boute)
 </td>
 
 </tr>
@@ -255,7 +255,7 @@ TorXakis has the following predefined functions; grouped by predefined data type
 <td>%(a,b :: Int) ::= Int  
 </td>
 
-<td>Modulo Infix operator  
+<td>Modulo Infix operator according to [Boute's Euclidean definition](#Boute)
 </td>
 
 </tr>
@@ -303,6 +303,23 @@ TorXakis has the following predefined functions; grouped by predefined data type
 </tbody>
 
 </table>
+
+<a name="Boute"></a>
+### Boute's Euclidean Definition
+
+The definitions of mod `/` and div `%` are according to Boute's Euclidean definition [1], that is,
+    so as to satisfy the formula
+
+    (for all ((m Int) (n Int))
+      (=> (distinct n 0)
+          (let ((q (div m n)) (r (mod m n)))
+            (and (= m (+ (* n q) r))
+                 (<= 0 r (- (abs n) 1))))))
+
+  [1] Boute, Raymond T. (April 1992). 
+      The Euclidean definition of the functions div and mod. 
+      ACM Transactions on Programming Languages and Systems (TOPLAS) 
+      ACM Press. 14 (2): 127 - 144. doi:10.1145/128861.128862.
 
 <a name="String"></a>
 
