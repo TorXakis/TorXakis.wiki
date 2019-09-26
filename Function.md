@@ -245,7 +245,7 @@ TorXakis has the following predefined functions; grouped by predefined data type
 <td>/(a,b :: Int) ::= Int  
 </td>
 
-<td>Division Infix operator according to [Boute's Euclidean definition](#boute)
+<td>Division Infix operator according to [Boute's Euclidean definition](Function#boute)
 </td>
 
 </tr>
@@ -255,7 +255,7 @@ TorXakis has the following predefined functions; grouped by predefined data type
 <td>%(a,b :: Int) ::= Int  
 </td>
 
-<td>Modulo Infix operator according to [Boute's Euclidean definition](#boute)
+<td>Modulo Infix operator according to [Boute's Euclidean definition](Function#boute)
 </td>
 
 </tr>
