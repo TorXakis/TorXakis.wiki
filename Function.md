@@ -304,7 +304,10 @@ TorXakis has the following predefined functions; grouped by predefined data type
 
 </table>
 
-### Boute's Euclidean Definition
+<a name="boutes-euclidean-definition"></a>
+
+### Boute's Euclidean Definition[¶](#boutes-euclidean-definition)
+### 
 
 The definitions of div `/` and mod `%` are according to Boute's Euclidean definition [1], that is,
     so as to satisfy the formula
