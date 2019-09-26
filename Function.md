@@ -245,7 +245,7 @@ TorXakis has the following predefined functions; grouped by predefined data type
 <td>/(a,b :: Int) ::= Int  
 </td>
 
-<td>Division Infix operator according to [Boute's Euclidean definition](#Boute)
+<td>Division Infix operator according to [Boute's Euclidean definition](#boute)
 </td>
 
 </tr>
@@ -255,7 +255,7 @@ TorXakis has the following predefined functions; grouped by predefined data type
 <td>%(a,b :: Int) ::= Int  
 </td>
 
-<td>Modulo Infix operator according to [Boute's Euclidean definition](#Boute)
+<td>Modulo Infix operator according to [Boute's Euclidean definition](#boute)
 </td>
 
 </tr>
@@ -304,10 +304,10 @@ TorXakis has the following predefined functions; grouped by predefined data type
 
 </table>
 
-<a name="Boute"></a>
+<a name="#boute"></a>
 ### Boute's Euclidean Definition
 
-The definitions of mod `/` and div `%` are according to Boute's Euclidean definition [1], that is,
+The definitions of div `/` and mod `%` are according to Boute's Euclidean definition [1], that is,
     so as to satisfy the formula
 
     (for all ((m Int) (n Int))
