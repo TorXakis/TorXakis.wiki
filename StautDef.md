@@ -222,3 +222,13 @@ ENDDEF
 </pre>
 
 The state automaton `check1000` specifies a system with two state `state0` and `state1`, one state variable `sum`, and three transitions. The system adds positive integer inputs until the sum is at least 1000, upon which it outputs `success`. Then it restarts the process starting with `sum := start_value`. Note the non-determinism when the `sum` is exactly equal to 1000.
+
+<pre>
+STAUTDEF m [C :: Int] () EXIT ::=
+    STATE   s0, s1, s2
+    INIT    s0
+    TRANS   s0 -> C ! 1 -> s1
+            s1 -> EXIT -> s2
+ENDDEF
+</pre>
+The state automaton `m` communicates `1` over channel `C` and then `EXIT`s.
