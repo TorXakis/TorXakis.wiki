@@ -137,7 +137,7 @@ NI
 </pre>
 is not allowed: 
 You either get the warning message 
-`unfoldCTbranch: Not unique`.
+`unfoldCTbranch: Not unique`
 or 
 `after: cannot find unique value for hidden variables`,
 depending on whether TorXakis can determine before or after executing the action that the hidden variables will be / are unique.
