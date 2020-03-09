@@ -126,3 +126,19 @@ The externally observable communication behaviour is equal to
 
 <pre> A ? x >-> B ! (x + 30)
 </pre>
+
+## Implementation
+
+TorXakis currently requires that hidden variables have a unique solution.
+For example, 
+<pre>HIDE [ Channel :: Int ] IN
+    A ? x  
+NI >-> B ! x
+</pre>
+is not allowed.
+This limitiation can often be circumvented, e.g. by 
+<pre>HIDE [ Channel :: Int ] IN
+    A ? x | B ? y [[ y == x ]]
+NI
+</pre>
+TorXakis might drop this requirement in the future: See https://github.com/TorXakis/TorXakis/issues/222 for more info.
