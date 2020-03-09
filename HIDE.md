@@ -131,13 +131,14 @@ The externally observable communication behaviour is equal to
 
 TorXakis currently requires that hidden variables have a unique solution.
 For example, 
-<pre>HIDE [ Channel :: Int ] IN
-    A ? x  
-NI >-> B ! x
+<pre>HIDE [ A :: Int ] IN
+    A ? x >-> B ! x
+NI 
 </pre>
-is not allowed.
+is not allowed: You get the warning message `unfoldCTbranch: Not unique`.
+
 This limitiation can often be circumvented, e.g. by 
-<pre>HIDE [ Channel :: Int ] IN
+<pre>HIDE [ A :: Int ] IN
     A ? x | B ? y [[ y == x ]]
 NI
 </pre>
